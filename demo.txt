@@ -2,3 +2,5 @@ Hello! everyone
 This is a sample project for creating github project
 Hiii 
 Hello 
+techpanda 
+GenAi
