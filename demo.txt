@@ -4,3 +4,5 @@ Hiii
 Hello 
 techpanda 
 GenAi
+jenkins software 
+ basics linux 
